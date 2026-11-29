@@ -266,3 +266,6 @@ Yeni alıcı/müşteri cevabı yok; yeni bounce yok. Gelen: sadece LinkedIn gene
 
 ## 29.11 sabah özeti
 Yeni alıcı/müşteri cevabı yok; yeni bounce yok. LinkedIn: "45 kişi profilinizi görüntüledi" ve genel "1 yeni mesaj" digest bildirimi, iş mesajı yok. Pazar: planlı gönderim yok, dün giden mail yok (LinkedIn notu gerekmedi). Takvim bilgisi yok (Pazar). Yarın 30.11 10:00: 16.11 grubuna 3. temas (Albo, Assly, Imperia; zamanlanmış görev kurulu). Workspace faturalama uyarısı açık (34 gün).
+
+## 29.11 akşam özeti
+Yeni alıcı/müşteri cevabı yok; yeni bounce yok. Gelenler DMARC raporu ve LinkedIn genel bildirimleri (profil görüntüleme 45, genel mesaj özeti). Bugün (Pazar) giden mail yok. Hafta 5 toplam 31 mail. Toplam ~168 mail, 10 bounce, 0 cevap, 0 teklif, 0 sipariş. Yarın 30.11 Pzt 10:00: 16.11 grubuna 3. temas (Albo, Assly, Imperia; zamanlanmış görev kurulu). Workspace faturalama uyarısı açık (34 gün).
