@@ -272,3 +272,6 @@ Yeni alıcı/müşteri cevabı yok; yeni bounce yok. Gelenler DMARC raporu ve Li
 
 ## 30.11 sabah özeti
 Yeni alıcı/müşteri cevabı yok; yeni bounce yok. LinkedIn: Taha Anıl Pulat 5 gün önce mesaj atmış (hatırlatma bildirimi; içerik mailde yok, alıcı gibi değil), diğeri DMARC raporu. Dün/önceki gün mail gitmedi (LinkedIn notu gerekmedi). Bugün 10:00: 16.11 grubuna 3. temas (Albo, Assly, Imperia; zamanlanmış görev kurulu). ~4.12: 21.11 grubuna 3. temas. Workspace faturalama uyarısı açık (35 gün).
+
+## 30.11 3. temas gönderildi (3)
+16.11 grubu: Albo (EN), Assly (FR), Imperia (RU). Thread'lerde cevap/bounce yoktu; fiyatsız tek soru + numune teklifi in-thread gitti. Toplam ~171 mail, 10 bounce, 0 cevap. Elimizdeki listede 3. temasını almamış firma kalmadı, 21.11 grubu (8) ve 26 bounce/LinkedIn-yolu firmalar dışında; sıradaki: ~4.12 21.11 grubuna 3. temas. Yeni firma için ağ erişimi veya Eray'dan liste gerekiyor.
