@@ -275,3 +275,6 @@ Yeni alıcı/müşteri cevabı yok; yeni bounce yok. LinkedIn: Taha Anıl Pulat 
 
 ## 30.11 3. temas gönderildi (3)
 16.11 grubu: Albo (EN), Assly (FR), Imperia (RU). Thread'lerde cevap/bounce yoktu; fiyatsız tek soru + numune teklifi in-thread gitti. Toplam ~171 mail, 10 bounce, 0 cevap. Elimizdeki listede 3. temasını almamış firma kalmadı, 21.11 grubu (8) ve 26 bounce/LinkedIn-yolu firmalar dışında; sıradaki: ~4.12 21.11 grubuna 3. temas. Yeni firma için ağ erişimi veya Eray'dan liste gerekiyor.
+
+## 30.11 bounce
+Albo (prodajabl@albo.biz): 550 5.4.1 alıcı adresi reddedildi (Access denied). CSV'de işaretli, LinkedIn yolu. Toplam bounce 11.
