@@ -269,3 +269,6 @@ Yeni alıcı/müşteri cevabı yok; yeni bounce yok. LinkedIn: "45 kişi profili
 
 ## 29.11 akşam özeti
 Yeni alıcı/müşteri cevabı yok; yeni bounce yok. Gelenler DMARC raporu ve LinkedIn genel bildirimleri (profil görüntüleme 45, genel mesaj özeti). Bugün (Pazar) giden mail yok. Hafta 5 toplam 31 mail. Toplam ~168 mail, 10 bounce, 0 cevap, 0 teklif, 0 sipariş. Yarın 30.11 Pzt 10:00: 16.11 grubuna 3. temas (Albo, Assly, Imperia; zamanlanmış görev kurulu). Workspace faturalama uyarısı açık (34 gün).
+
+## 30.11 sabah özeti
+Yeni alıcı/müşteri cevabı yok; yeni bounce yok. LinkedIn: Taha Anıl Pulat 5 gün önce mesaj atmış (hatırlatma bildirimi; içerik mailde yok, alıcı gibi değil), diğeri DMARC raporu. Dün/önceki gün mail gitmedi (LinkedIn notu gerekmedi). Bugün 10:00: 16.11 grubuna 3. temas (Albo, Assly, Imperia; zamanlanmış görev kurulu). ~4.12: 21.11 grubuna 3. temas. Workspace faturalama uyarısı açık (35 gün).
