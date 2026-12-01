@@ -281,3 +281,6 @@ Albo (prodajabl@albo.biz): 550 5.4.1 alıcı adresi reddedildi (Access denied). 
 
 ## 30.11 akşam özeti
 Yeni alıcı/müşteri cevabı yok. Bounce: sadece sabahki Albo (zaten işaretli, toplam 11). LinkedIn: Taha Anıl Pulat mesaj hatırlatması (içerik mailde yok), DMARC raporu. Bugün 3 mail gitti (16.11 grubuna 3. temas: Albo [bounce], Assly, Imperia). Hafta 6'da 3 mail. Toplam ~171 mail, 11 bounce, 0 cevap, 0 teklif, 0 sipariş. Yarın 1.12: planlı gönderim yok; ~4.12 21.11 grubuna 3. temas (8). Yeni firma için ağ erişimi/Eray'dan liste bekleniyor. Workspace faturalama uyarısı açık (35 gün).
+
+## 1.12 sabah özeti
+Yeni alıcı/müşteri cevabı yok; yeni bounce yok (listedeki mailer-daemon mesajı 30.11 Albo bounce'u, zaten işli). LinkedIn: "Taha Anıl Pulat ve 1 diğer kişinin mesajı bekliyor" bildirimi (iki kişi mesaj bekliyor; içerik mailde yok, Eray telefondan bakmalı), diğeri DMARC raporu ve paylaşım bildirimi. Dün/önceki gün giden mail: dünkü 3 temanın LinkedIn notları dün akşam verildi. Bugün planlı gönderim yok. ~4.12 21.11 grubuna 3. temas (8). Workspace faturalama uyarısı açık (36 gün).
