@@ -284,3 +284,6 @@ Yeni alıcı/müşteri cevabı yok. Bounce: sadece sabahki Albo (zaten işaretli
 
 ## 1.12 sabah özeti
 Yeni alıcı/müşteri cevabı yok; yeni bounce yok (listedeki mailer-daemon mesajı 30.11 Albo bounce'u, zaten işli). LinkedIn: "Taha Anıl Pulat ve 1 diğer kişinin mesajı bekliyor" bildirimi (iki kişi mesaj bekliyor; içerik mailde yok, Eray telefondan bakmalı), diğeri DMARC raporu ve paylaşım bildirimi. Dün/önceki gün giden mail: dünkü 3 temanın LinkedIn notları dün akşam verildi. Bugün planlı gönderim yok. ~4.12 21.11 grubuna 3. temas (8). Workspace faturalama uyarısı açık (36 gün).
+
+## 1.12 akşam özeti
+Yeni alıcı/müşteri cevabı yok; yeni bounce yok. LinkedIn: mesaj bekliyor bildirimi (içerik mailde yok); proje dışı bildirimler işlenmedi. Bugün giden mail yok. Toplam ~171 mail, 11 bounce, 0 cevap, 0 teklif, 0 sipariş. ~4.12: 21.11 grubuna 3. temas (8). Workspace faturalama uyarısı açık, acil (özet Eray'a iletildi).
