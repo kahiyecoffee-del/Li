@@ -287,3 +287,6 @@ Yeni alıcı/müşteri cevabı yok; yeni bounce yok (listedeki mailer-daemon mes
 
 ## 1.12 akşam özeti
 Yeni alıcı/müşteri cevabı yok; yeni bounce yok. LinkedIn: mesaj bekliyor bildirimi (içerik mailde yok); proje dışı bildirimler işlenmedi. Bugün giden mail yok. Toplam ~171 mail, 11 bounce, 0 cevap, 0 teklif, 0 sipariş. ~4.12: 21.11 grubuna 3. temas (8). Workspace faturalama uyarısı açık, acil (özet Eray'a iletildi).
+
+## 2.12 sabah özeti
+Yeni alıcı/müşteri cevabı yok; yeni bounce yok. Gelenler proje dışı iş başvurusu yanıtı (işlenmedi) ve LinkedIn genel bildirimleri. Dün/önceki gün giden mail yok (LinkedIn notu gerekmedi). Bugün planlı gönderim yok. 4.12 10:00: 21.11 grubuna 3. temas (8; zamanlanmış görev kuruldu). Workspace faturalama uyarısı açık, acil (son tarih 7.12).
